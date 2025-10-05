@@ -1,0 +1,15 @@
+streamlit
+prophet
+pandas
+joblib
+matplotlib
+plotly
+fastapi
+uvicorn
+jinja2
+joblib
+prophet
+pandas
+plotly
+python-multipart
+pydantic

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>🚨 Daily Crime Count Forecasting</h1>
+        <p>Forecast future daily crime counts using a pre-trained **Prophet** model.</p>
+    </header>
+
+    <main>
+        <section class="controls">
+            <h2>Forecasting Controls</h2>
+            <form id="forecast-form">
+                <label for="periods">Select Forecast Horizon (Days):</label>
+                <input type="number" id="periods" name="periods" min="30" max="730" value="90" required>
+                <button type="submit" id="generate-button">Generate Forecast</button>
+            </form>
+            <div id="status-message" class="hidden"></div>
+        </section>
+
+        <section id="results" class="hidden">
+            <h2>📊 Forecast Data</h2>
+            <p id="forecast-summary"></p>
+            <table id="forecast-table">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Predicted Crime Count</th>
+                        <th>Lower Bound (80%)</th>
+                        <th>Upper Bound (80%)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+            </section>
+    </main>
+
+    <footer>
+        <p>&copy; Crime Forecasting App - Powered by FastAPI</p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
